@@ -1,0 +1,27 @@
+{
+    "name": "fullsmack/laravel-persist-event-store",
+    "description": "A simple event store package for Laravel that integrates with Laravel Persist",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3 || ^8.4",
+        "illuminate/support": "^11.0 || ^12.0",
+        "illuminate/console": "^11.0 || ^12.0",
+        "illuminate/database": "^11.0 || ^12.0",
+        "illuminate/filesystem": "^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "FullSmack\\LaravelPersistEventStore\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "FullSmack\\LaravelPersistEventStore\\LaravelPersistEventStoreServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

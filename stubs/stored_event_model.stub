@@ -1,0 +1,12 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Models;
+
+use FullSmack\LaravelPersistEventSourcing\Models\StoredEvent;
+
+class {{ class }} extends StoredEvent
+{
+    protected $table = '{{ table }}';
+}
